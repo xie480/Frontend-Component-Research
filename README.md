@@ -46,11 +46,16 @@ New-Item -ItemType Junction -Path $target -Target (Get-Location).Path
 
 ## 组件索引
 
-| 技术栈 | 收录项目 |
+目前收录 20 个项目。目录按技术栈和用途组织，先找到缺的那类，再按项目现有依赖选 1–2 个查官方示例。
+
+| 要解决的问题 | 从这里找 |
 | --- | --- |
-| React / Next.js | Fancy Components、Motion Primitives、Magic UI 开源组件、Velora UI 开源版、Neobrutalism Components |
-| Vue / Nuxt | Inspira UI、Nuxt UI v4 |
-| 纯 HTML/CSS | 100 CSS Designs |
+| React 首屏、动效与视觉风格 | Fancy Components、Motion Primitives、Magic UI 开源组件、Velora UI 开源版、Neobrutalism Components |
+| React / Vue 应用控件与布局 | Mantine、Nuxt UI v4、Naive UI；Vue 动效另外看 Inspira UI |
+| Svelte 与纯 HTML/CSS | shadcn-svelte；Pico CSS 适合作为样式基础，100 CSS Designs 适合查视觉示例 |
+| 数据表格与图表 | TanStack Table、Apache ECharts |
+| 编辑器与交互画布 | Tiptap Editor、React Flow / Svelte Flow、Excalidraw |
+| 拖拽、轮播与图标 | dnd kit、Embla Carousel、Lucide |
 
 查看[选型流程](SKILL.md)和[组件索引](references/catalog.md)可了解完整规则及各库的官方 Demo、GitHub 源码和许可原文。两份文件的正文均为英文。
 
