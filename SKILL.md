@@ -3,28 +3,28 @@ name: frontend-component-research
 description: 新增或明显重设计前端页面、窗口、组件时，在 Image2 原型前完成组件选型，评估项目复用、外部组件许可和依赖成本。纯逻辑改动、仅改文案或小修样式时不触发。
 ---
 
-# 前端组件选型
+# Frontend component research
 
-调研全程只读。不运行 `add`，不安装依赖，不写业务文件。可借用已有搜索工具，也可直接查阅项目和官方链接。无需新增脚本、MCP 或运行依赖。
+Keep research read-only. Do not run `add` commands, install dependencies, or write application files. Use existing search tools if helpful, or inspect the project and official sources directly. This skill requires no additional scripts, MCP servers, or runtime dependencies.
 
-## 先看项目
+## Start with the project
 
-1. 从相邻页面、共享组件和实际调用处找同类实现。对照设计规范、主题变量与交互约定，再从依赖清单和锁文件确认框架版本、样式方案和动效库。
-2. 按用户要完成的操作拆出关键组件。检查现有组件能否覆盖所需状态、移动布局、键盘操作和减少动效偏好。已有合适实现就优先复用，能用现有扩展点解决就局部改造。没有缺口时跳过外部调研。
+1. Look for similar implementations in nearby pages, shared components, and their call sites. Check design guidelines, theme tokens, and interaction patterns. Verify framework versions, styling tools, and animation libraries in the dependency manifest and lockfile.
+2. Identify the key components users need to complete their tasks. Check whether existing components cover the required states, mobile layouts, keyboard interactions, and reduced-motion preferences. Reuse suitable components first. Prefer a small adaptation through existing extension points when needed. Skip external research if the project already covers every requirement.
 
-## 只查缺口
+## Research only what is missing
 
-从[组件索引](references/catalog.md)按技术栈和场景选最相关的 1–2 个库，不遍历全表。只读查看具体组件的官方 Demo、文档和对应版本源码。核对实际交互、可配置项、导入项、样式和运行环境。不要为了一个组件切换技术栈或引入整套依赖。
+Choose the one or two most relevant libraries from the [component catalog](references/catalog.md) based on the stack and use case. Do not survey the entire catalog. Inspect each candidate's official demo, documentation, and source for the relevant version. Check behavior, configuration options, imports, styles, and runtime requirements. Never switch stacks or bring in a whole suite for one component.
 
-直接复用或修改外部代码前，确认该组件属于免费范围、许可允许当前商业用途、能履行声明保留等义务，并核对新增依赖及版本兼容性。排除付费 Pro。图片、字体、图标和第三方代码分别核查。证据不足时写明未核实项，只参考设计，不复制授权不明的素材或源码。
+Before reusing or adapting external code, verify that the specific component is free, its license permits the intended commercial use, and you can meet obligations such as retaining notices. Check new dependencies and version compatibility. Exclude paid Pro offerings. Verify images, fonts, icons, and third-party code separately. If the evidence is incomplete, state what remains unverified. Use the design only as a reference and do not copy code or assets with unclear licensing.
 
-## 给出结论，再做原型
+## Recommend an approach before prototyping
 
-每个关键组件用一句话写明组件名、结论和最关键的理由。项目内给出实际路径，外部候选附具体来源、许可和新增依赖。按以下标准选一项。
+Give one sentence per key component with its name, one of the following decisions, and the main reason. Cite the actual file path for local components. For external candidates, include the specific source, license, and any new dependencies.
 
-- **直接复用**　现有接口和样式已满足需求。
-- **局部改造**　说明保留什么、只改哪里，例如沿用对话框的焦点管理，调整内容布局。
-- **仅借鉴设计**　指出值得参考的布局或交互，不复制实现。
-- **自定义**　说明现有方案缺少的关键能力，或引入成本为何过高。
+- **Reuse as is** when the existing API and styling meet the requirements.
+- **Adapt locally** when a small change is enough. State what to keep and what to change, such as keeping a dialog's focus management while adjusting its content layout.
+- **Use as design inspiration only** when a layout or interaction is worth studying. Identify the useful detail without copying the implementation.
+- **Build a custom component** when existing options lack a key capability or cost too much to integrate. Explain the deciding factor.
 
-仅要求调研时到此结束。进入设计时按项目的 Image2 流程执行。新页面、窗口或组件先生成视觉原型，原型确认后才能安装选定组件和编码。Image2 不可用时说明限制，按项目规则提供替代原型，同样等待确认。不要用整张原型图代替可交互的界面。
+Stop here for research-only requests. For design work, follow the project's Image2 workflow. For a new page, window, or component, create a visual prototype first. Wait for prototype approval before installing selected components or writing code. If Image2 is unavailable, disclose the limitation, provide an alternative prototype under the project rules, and wait for approval. Never substitute a full prototype image for an interactive interface.
