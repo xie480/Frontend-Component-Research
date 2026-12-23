@@ -46,7 +46,7 @@ New-Item -ItemType Junction -Path $target -Target (Get-Location).Path
 
 ## 组件索引
 
-目前收录 21 个项目。目录按技术栈和用途组织，先找到缺的那类，再按项目现有依赖选 1–2 个查官方示例。
+目前收录 22 个项目。目录按技术栈和用途组织，先找到缺的那类，再按项目现有依赖选 1–2 个查官方示例。
 
 | 要解决的问题 | 从这里找 |
 | --- | --- |
@@ -57,6 +57,7 @@ New-Item -ItemType Junction -Path $target -Target (Get-Location).Path
 | 编辑器与交互画布 | Tiptap Editor、React Flow / Svelte Flow、Excalidraw |
 | 拖拽、轮播与图标 | dnd kit、Embla Carousel、Lucide |
 | 创意网页、滚动动效与 3D 视觉参考 | MengTo/Skills（设计案例、可运行演示与实现参考，不是组件库） |
+| 网页动效、微交互、页面转场与滚动叙事 | Animation Handbook（原生 HTML/CSS/JavaScript 的可交互动效示例、参数与提示词，不是组件库） |
 
 查看[选型流程](SKILL.md)和[组件索引](references/catalog.md)可了解完整规则及各库的官方 Demo、GitHub 源码和许可原文。两份文件的正文均为英文。
 
