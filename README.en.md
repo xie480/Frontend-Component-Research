@@ -1,6 +1,6 @@
-# Frontend Component Research
+<h1 align="center">Frontend Component Research</h1>
 
-**[简体中文](README.md)** | English
+<p align="center"><a href="README.md">简体中文</a> · <strong>English</strong></p>
 
 A skill that helps Codex select components before writing frontend code. It first checks the project's existing components. Only when a gap is identified does it select one or two relevant libraries from the catalog and review their official examples, source code, commercial-use licenses, and dependencies.
 

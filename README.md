@@ -1,6 +1,6 @@
-# Frontend Component Research
+<h1 align="center">Frontend Component Research</h1>
 
-**简体中文** | [English](README.en.md)
+<p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
 
 一个帮助 Codex 在写前端代码前完成组件选型的 Skill。它先检查项目里已经有哪些组件，只有遇到缺口时，才从索引中挑选 1–2 个相关库，核对官方示例、源码、商用许可和依赖。
 
